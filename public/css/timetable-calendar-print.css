@@ -1,0 +1,63 @@
+@media print {
+    * {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+    }
+
+    body {
+        background: #fff !important;
+    }
+
+    .sidebar,
+    .sidebar-overlay,
+    .topbar,
+    footer,
+    #btn-print-calendar,
+    .btn,
+    .fc-header-toolbar .fc-button-group,
+    .fc-header-toolbar .fc-today-button {
+        display: none !important;
+    }
+
+    .main-content {
+        margin-left: 0 !important;
+    }
+
+    .calendar-page .filters-card {
+        position: static !important;
+        box-shadow: none !important;
+        border: 1px solid #ddd !important;
+    }
+
+    .calendar-page .calendar-card {
+        box-shadow: none !important;
+        border: 1px solid #ddd !important;
+    }
+
+    .calendar-page .fc {
+        font-size: 11px;
+    }
+
+    .calendar-page .subject-legend {
+        display: block !important;
+        border-top: 1px solid #ddd !important;
+        margin-top: 6px !important;
+        padding-top: 6px !important;
+    }
+
+    .calendar-page .subject-legend .legend-chip {
+        background: #fff !important;
+    }
+
+    .calendar-page .fc-toolbar {
+        padding: 0 !important;
+    }
+
+    .calendar-page .fc-timegrid-slot {
+        height: 30px !important;
+    }
+
+    .calendar-page .tt-subject-accent {
+        box-shadow: inset 3px 0 0 var(--tt-subject-color, #0d6efd) !important;
+    }
+}

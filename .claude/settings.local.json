@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(php artisan migrate:*)",
+      "Bash(composer require:*)",
+      "Bash(php artisan route:list:*)",
+      "Bash(php -l:*)",
+      "Bash(php artisan:*)",
+      "Bash(php artisan cache:clear:*)"
+    ]
+  }
+}
